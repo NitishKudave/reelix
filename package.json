@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "framer-motion": "^12.42.2",
+    "instagram-url-direct": "^2.0.7",
+    "lucide-react": "^1.23.0",
+    "nayan-media-downloader": "^0.0.1-security",
     "next": "16.2.10",
     "react": "19.2.4",
     "react-dom": "19.2.4"
